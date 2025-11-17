@@ -25,7 +25,7 @@ A simple and interactive **Local Storage Manager** built using:
 
 ## 🎮 Demo
 Example screenshot:  
-<img src="./assets/imgs/image.png" width="300" alt="Screenshot">
+<img src="https://raw.githubusercontent.com/bakror/local-storage-manager/refs/heads/main/imgs/image.png" width="300" alt="Screenshot">
 
 ---
 
