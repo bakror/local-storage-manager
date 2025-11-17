@@ -1,26 +1,43 @@
-# 🎯 Handle Local Storage
+# 🎯 Local Storage Manager
 
-لعبة "الرجل المشنوق" بسيطة وممتعة، مبنية باستخدام  
+A simple and interactive **Local Storage Manager** built using:  
 **HTML + CSS + JavaScript**
 
 ---
 
 ## 🚀 Features
-- اختيار كلمة عشوائية من قائمة جاهزة  
-- عرض الحروف الصحيحة  
-- إعادة اللعب (Restart)  
-- واجهة بسيطة وسهلة
+- **Add Items:** Store a key-value pair in Local Storage  
+- **Check Items:** Verify if a specific item exists  
+- **Delete Items:** Remove any item from Local Storage  
+- **Show Items:** Display all stored items with pagination  
+- **Update Items:** Edit keys and values directly from the interface  
+- **User-Friendly:** Easy to use interface with interactive buttons
 
 ---
 
 ## 🛠️ Tech Used
 - HTML  
 - CSS  
-- JavaScript
+- JavaScript  
+- SweetAlert2 (for alerts)
 
 ---
 
 ## 🎮 Demo
-مثال:
-> <img src="./imgs/image.png" width="300" alt="Screenshot">
+Example screenshot:  
+<img src="./assets/imgs/image.png" width="300" alt="Screenshot">
 
+---
+
+## ⚙️ How To Use
+1. Open `index.html` in your browser  
+2. Type a key in the input field  
+3. Use the buttons to:
+   - **Add Item:** Create a new Local Storage entry  
+   - **Check Item:** Verify if it exists  
+   - **Delete Item:** Remove it  
+   - **Show Items:** View all entries with pagination and update options  
+
+---
+
+## 📂 Project Structure
