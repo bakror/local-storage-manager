@@ -41,3 +41,11 @@ Example screenshot:
 ---
 
 ## 📂 Project Structure
+    └── 📁css
+        ├── style.css
+    └── 📁imgs
+        ├── image.png
+    └── 📁js
+        ├── main.js
+    ├── index.html
+    └── README.md
